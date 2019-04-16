@@ -6,4 +6,4 @@ Welcome to the SLCM wiki!
 
 [Main calculation formulas](https://github.com/Flatnoise/SLCM/wiki/Formulas)
 
-[Paramaters and their descriptions](https://github.com/Flatnoise/SLCM/wiki/Parameters)
+[Parameters and their descriptions](https://github.com/Flatnoise/SLCM/wiki/Parameters)
